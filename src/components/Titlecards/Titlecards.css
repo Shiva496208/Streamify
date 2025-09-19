@@ -1,0 +1,55 @@
+.titlecards{
+    /* width: 100%; */
+   margin-top: 50px;
+   margin-bottom: 50px;
+     width: 100%; 
+   overflow: hidden;
+   /* overflow: hidden; */
+   /* position: relative; */
+   /* position: absolute; */
+}
+.titlecards h2{
+    margin-bottom: 8px;
+    
+}
+.card-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: scroll;
+  /* Add this line to force the scroll */
+  width: 100vw;
+  /* Also consider adding overflow-y: hidden to prevent vertical scrollbars */
+  overflow-y: hidden;
+}
+.card-list::-webkit-scrollbar{
+    display: none;
+ } 
+.card-list img{
+    height: 130px;
+    width: 240px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.card-list .card{
+    position: relative;
+}
+.card-list .card p{
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}
+@media (max-width:800px){
+.titlecards{
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.titlecards h2{
+    font-size: 20px;
+}
+.card-list img{
+    width: 200px;
+}
+.card-list p{
+font-size: 12px;
+}
+}

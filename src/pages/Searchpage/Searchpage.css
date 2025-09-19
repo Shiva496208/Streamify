@@ -1,0 +1,24 @@
+/* .allcards{
+    margin-top: 100px;
+} */
+ .searchpage{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    /* justify-content: center; */
+ }
+ .allcards{
+   margin-top:80px;
+   margin-bottom: 80px;
+   margin-left: 3%;
+   /* display: flex;
+   flex-direction: column; */
+ }
+ .allcards .card-list img{
+   height: 180px;
+   width: 300px;
+ }
+ .nav{
+    position:absolute;
+    top: 0;
+ }
